@@ -1,0 +1,1 @@
+window.TASK_API_BASE_URL = 'https://localhost:7030/api/tasks';

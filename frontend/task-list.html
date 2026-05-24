@@ -1,0 +1,103 @@
+<div class="p-4">
+  <div class="row mb-4">
+    <div class="col-lg-8">
+      <h2><i class="bi bi-list-check"></i> Your Tasks</h2>
+    </div>
+    <div class="col-lg-4 text-end">
+      <a href="#" onclick="loadPage('create-task.html', document.querySelector('a[href*=create]')); return false;" class="btn btn-success btn-sm">
+        <i class="bi bi-plus-lg"></i> New Task
+      </a>
+    </div>
+  </div>
+
+  <div class="card filter-panel mb-4">
+    <div class="card-body">
+      <div class="row g-3 align-items-end">
+        <div class="col-lg-5">
+          <label for="taskSearch" class="form-label"><i class="bi bi-search"></i> Search</label>
+          <input type="search" class="form-control" id="taskSearch" placeholder="Search title or description...">
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <label for="statusFilter" class="form-label"><i class="bi bi-diagram-3"></i> Status</label>
+          <select class="form-select" id="statusFilter">
+            <option value="all">All tasks</option>
+            <option value="Planned">Planned</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Completed">Completed</option>
+          </select>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <label for="priorityFilter" class="form-label"><i class="bi bi-exclamation-diamond"></i> Priority</label>
+          <select class="form-select" id="priorityFilter">
+            <option value="all">All</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+        </div>
+        <div class="col-lg-3 d-flex gap-2">
+          <button type="button" class="btn btn-primary flex-grow-1" id="clearFiltersBtn">
+            <i class="bi bi-x-circle"></i> Clear
+          </button>
+          <button type="button" class="btn btn-outline-light flex-grow-1" id="refreshTasksBtn">
+            <i class="bi bi-arrow-clockwise"></i> Refresh
+          </button>
+        </div>
+      </div>
+      <div class="mt-3 small text-muted" id="filterSummary">Showing all tasks</div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-12">
+      <div id="taskAccordion" class="accordion"></div>
+      <div id="noTasksAlert" class="alert alert-warning text-center d-none">
+        <i class="bi bi-inbox"></i> No tasks yet. <a href="#" onclick="loadPage('create-task.html', this); return false;">Create one now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="row mt-4">
+    <div class="col-lg-12">
+      <div id="taskStats" class="row text-center d-none">
+        <div class="col-md-3">
+          <div class="card stat-card stat-card-info text-white">
+            <div class="card-body">
+              <i class="bi bi-clipboard-check display-4"></i>
+              <p class="card-text mb-0">Total Tasks</p>
+              <h4 id="totalTasksCount">0</h4>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card stat-card stat-card-warning text-white">
+            <div class="card-body">
+              <i class="bi bi-hourglass-split display-4"></i>
+              <p class="card-text mb-0">In Progress</p>
+              <h4 id="inProgressCount">0</h4>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card stat-card stat-card-danger text-white">
+            <div class="card-body">
+              <i class="bi bi-exclamation-lg display-4"></i>
+              <p class="card-text mb-0">High Priority</p>
+              <h4 id="highPriorityCount">0</h4>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card stat-card stat-card-success text-white">
+            <div class="card-body">
+              <i class="bi bi-check-circle display-4"></i>
+              <p class="card-text mb-0">Completed</p>
+              <h4 id="completedCount">0</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+

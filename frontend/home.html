@@ -1,0 +1,68 @@
+<div class="p-4">
+  <div class="row mb-4">
+    <div class="col-lg-8">
+      <div class="alert alert-info alert-dismissible fade show" role="alert">
+        <i class="bi bi-info-circle-fill"></i> <strong>Welcome!</strong> Manage your tasks efficiently with our Task Manager.
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 border-primary shadow-sm">
+        <div class="card-body text-center">
+          <i class="bi bi-plus-circle display-4 text-primary mb-3"></i>
+          <h5 class="card-title">Create Task</h5>
+          <p class="card-text">Add a new task to your list with title, due date, priority, and status.</p>
+          <a href="#" onclick="loadPage('create-task.html', document.querySelector('a[href*=create]')); return false;" class="btn btn-primary btn-sm">
+            <i class="bi bi-arrow-right-circle"></i> Get Started
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 border-success shadow-sm">
+        <div class="card-body text-center">
+          <i class="bi bi-list-task display-4 text-success mb-3"></i>
+          <h5 class="card-title">View Tasks</h5>
+          <p class="card-text">Browse all your tasks, organized and grouped by status and priority.</p>
+          <a href="#" onclick="loadPage('task-list.html', document.querySelector('a[href*=task]')); return false;" class="btn btn-success btn-sm">
+            <i class="bi bi-arrow-right-circle"></i> View All
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 border-info shadow-sm">
+        <div class="card-body text-center">
+          <i class="bi bi-gear display-4 text-info mb-3"></i>
+          <h5 class="card-title">Features</h5>
+          <p class="card-text">Dark mode, notifications, task grouping, and more.</p>
+          <button class="btn btn-info btn-sm" onclick="showFeatureAlert()">
+            <i class="bi bi-question-circle"></i> Learn More
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-lg-12">
+      <div class="card bg-light">
+        <div class="card-header bg-primary text-white">
+          <h5 class="mb-0"><i class="bi bi-book"></i> Quick Tips</h5>
+        </div>
+        <div class="card-body">
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> <strong>Organize:</strong> Group tasks by status and priority.</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> <strong>Track:</strong> Monitor task progress with status updates.</li>
+            <li><i class="bi bi-check-circle-fill text-success"></i> <strong>Dark Mode:</strong> Toggle dark mode from the header for comfortable viewing.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

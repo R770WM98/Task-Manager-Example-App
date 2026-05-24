@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|c:\\users\\ryfa_zenka\\source\\repos\\taskmanagerapi\\taskmanagerapi\\taskmanagerapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|solutionrelative:taskmanagerapi\\taskmanagerapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|c:\\users\\ryfa_zenka\\source\\repos\\taskmanagerapi\\taskmanagerapi\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|solutionrelative:taskmanagerapi\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|c:\\users\\ryfa_zenka\\source\\repos\\taskmanagerapi\\taskmanagerapi\\data\\taskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|solutionrelative:taskmanagerapi\\data\\taskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|c:\\users\\ryfa_zenka\\source\\repos\\taskmanagerapi\\taskmanagerapi\\controller\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|solutionrelative:taskmanagerapi\\controller\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|c:\\users\\ryfa_zenka\\source\\repos\\taskmanagerapi\\taskmanagerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|solutionrelative:taskmanagerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|c:\\users\\ryfa_zenka\\source\\repos\\taskmanagerapi\\taskmanagerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|solutionrelative:taskmanagerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|c:\\users\\ryfa_zenka\\source\\repos\\taskmanagerapi\\taskmanagerapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DBB4571-4E83-00F7-E331-B61069F33817}|TaskManagerAPI\\TaskManagerAPI.csproj|solutionrelative:taskmanagerapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskManagerAPI.http",
+              "DocumentMoniker": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\TaskManagerAPI.http",
+              "RelativeDocumentMoniker": "TaskManagerAPI\\TaskManagerAPI.http",
+              "ToolTip": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\TaskManagerAPI.http",
+              "RelativeToolTip": "TaskManagerAPI\\TaskManagerAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-24T11:52:06.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TaskManagerAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TaskManagerAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-23T03:13:27.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagerAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Program.cs",
+              "RelativeToolTip": "TaskManagerAPI\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwCcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T02:48:59.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Controller\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskManagerAPI\\Controller\\TaskController.cs",
+              "ToolTip": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Controller\\TaskController.cs",
+              "RelativeToolTip": "TaskManagerAPI\\Controller\\TaskController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAQwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:27:32.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagerAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\appsettings.json",
+              "RelativeToolTip": "TaskManagerAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T16:15:55.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Data\\TaskContext.cs",
+              "RelativeDocumentMoniker": "TaskManagerAPI\\Data\\TaskContext.cs",
+              "ToolTip": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Data\\TaskContext.cs",
+              "RelativeToolTip": "TaskManagerAPI\\Data\\TaskContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:13:43.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManagerAPI\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\Ryfa_Zenka\\source\\repos\\TaskManagerAPI\\TaskManagerAPI\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TaskManagerAPI\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:45:23.9Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
